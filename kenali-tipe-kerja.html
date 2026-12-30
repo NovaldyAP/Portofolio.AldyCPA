@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenali Tipe Kerja Anda</title>
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://novaldyap.github.io/Portofolio.AldyCPA/kenali-tipe-kerja.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://novaldyap.github.io/Portofolio.AldyCPA/kenali-tipe-kerja.html">
+<meta property="og:title" content="Kenali Tipe Kerja Anda (RIASEC) — Career Preparation · Aldy CPA">
+<meta property="og:description" content="Alat refleksi minat karier berbasis model Holland (RIASEC) untuk mahasiswa ekonomi dan bisnis. Jawab 30 pernyataan, lihat tipe kerja dominan, rekomendasi karier &amp; bisnis, plus PDF hasil.">
+<meta property="og:image" content="https://novaldyap.github.io/Portofolio.AldyCPA/profile.png">
+
+<meta name="claude:search" content="Alat refleksi minat karier berbasis model Holland RIASEC untuk mahasiswa ekonomi dan bisnis. Jawab 30 pernyataan, lihat tipe kerja dominan, posisi kerja yang cocok, dan jenis bisnis yang cocok.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:dark;--bg:#0A1424;--bg2:#0F1D33;--card:#12223B;--card2:#172A47;--ink:#F3EEDF;--mut:#B6BDCB;--gold:#D9B45A;--gold2:#F3DC9A;--gold3:#A8842F;--line:#2A3C5C;--navy:#1F3A5F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1C3256 0%,transparent 60%),var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+.w{max-width:780px;margin:0 auto;padding:0 16px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+h1,h2,h3,.code{font-family:"Playfair Display",Georgia,serif}
+@media print{header,#quiz,#data,#pdf{display:none}.res{display:grid!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+header{padding:40px 0 34px;text-align:center;position:relative}
+header .emb{width:86px;height:86px;margin:0 auto 14px;display:block}
+header .kick{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 10px}
+header h1{font-size:clamp(32px,7vw,48px);line-height:1.08;margin:0 0 12px;font-weight:700;background:linear-gradient(180deg,var(--gold2),var(--gold) 60%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:0 auto;color:var(--mut);max-width:560px}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;margin:20px auto 0;max-width:280px}
+.rule i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.rule i:last-child{transform:scaleX(-1)}
+.rule b{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+main{display:grid;gap:18px;padding-bottom:40px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid #D9B45A40;border-radius:22px;padding:22px;box-shadow:0 18px 40px #00000055,inset 0 1px 0 #ffffff0d}
+.card h2{font-size:23px;margin:0 0 6px;font-weight:700;color:var(--gold2)}
+.sub{color:var(--mut);font-size:15px;margin:0 0 12px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:1px solid #D9B45A66;background:transparent;color:var(--gold2);border-radius:999px;padding:11px 20px;min-height:48px;font-weight:600;letter-spacing:.02em}
+.btn.pri{background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold3));border-color:var(--gold);color:#1A1406;box-shadow:0 8px 20px #D9B45A33}
+.btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
+.prog{font-weight:600;color:var(--mut);font-size:14px;letter-spacing:.04em}
+.bar{height:6px;background:#0A1424;border-radius:99px;overflow:hidden;margin:14px 0 6px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold3),var(--gold2));width:0;transition:width .25s}
+.q{padding:16px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border:0}
+.q p{margin:0 0 10px;font-weight:500}
+.q p span{color:var(--gold);font-family:"Playfair Display",Georgia,serif;font-weight:700;margin-right:8px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opts button{border:1px solid var(--line);background:#0E1B30;color:var(--ink);border-radius:12px;min-height:46px;padding:8px 6px;font-weight:500;font-size:15px;transition:all .15s}
+.opts button:hover{border-color:#D9B45A88}
+.opts button[aria-pressed=true]{background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:var(--gold);color:#1A1406;font-weight:700}
+.res{display:none}
+.res.on{display:grid;gap:18px}
+.hero{text-align:center}
+.code{font-size:clamp(54px,15vw,84px);font-weight:700;letter-spacing:.12em;margin:4px 0;background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rows{display:grid;gap:10px;margin-top:16px;text-align:left}
+.r{display:grid;grid-template-columns:150px 1fr 42px;gap:10px;align-items:center;font-size:15px}
+.r .t{height:10px;background:#0A1424;border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.r .t i{display:block;height:100%;background:#5E7396}
+.r.top3 b{color:var(--gold2)}
+.r.top3 .t i{background:linear-gradient(90deg,var(--gold3),var(--gold2))}
+.r em{font-style:normal;font-variant-numeric:tabular-nums;text-align:right;color:var(--mut)}
+@media (max-width:480px){.r{grid-template-columns:136px 1fr 36px;font-size:14px}}
+.type{border:1px solid #D9B45A40;border-radius:18px;padding:18px;background:#0E1B30}
+.type h3{margin:0 0 4px;font-size:24px;color:var(--ink)}
+.type .lab{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.18em;margin:0}
+.type p{margin:6px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
+.cols div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.cols b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.cols ul{margin:0;padding-left:18px;font-size:15px}
+.cols li::marker{color:var(--gold)}
+.note{font-size:14px;color:var(--mut);border:1px dashed var(--line);border-radius:16px;padding:14px 16px}
+.fld{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+@media (max-width:560px){.fld{grid-template-columns:1fr}}
+.fld label{display:grid;gap:6px;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fld input{font:inherit;letter-spacing:0;text-transform:none;border:1px solid var(--line);background:#0A1424;color:var(--ink);border-radius:12px;padding:11px 14px;min-height:48px}
+.fld input::placeholder{color:#7D879A}
+.halal{border-color:var(--gold);background:linear-gradient(180deg,#1E2B3F,#152238)}
+.halal ol{margin:10px 0 0;padding-left:22px}
+.halal li{margin:6px 0}.halal li::marker{color:var(--gold);font-weight:700}
+.dalil{font-size:14px;color:var(--mut);margin:10px 0 0;font-style:italic}
+.err{color:#FF9C8F;font-size:14px;font-weight:600;margin:8px 0 0;min-height:1em}
+footer{color:#8D97A9;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:4px 16px 34px}
+</style>
+</head>
+<body>
+<a href="./" style="position:fixed;top:12px;left:12px;z-index:50;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;background:rgba(12,24,44,.82);border:1px solid rgba(217,180,90,.55);color:#F3DC9A;font:600 13px/1 Inter,system-ui,sans-serif;text-decoration:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 18px rgba(0,0,0,.35);">← Portofolio</a>
+<header><div class="w">
+<svg class="emb" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DC9A"/><stop offset=".6" stop-color="#D9B45A"/><stop offset="1" stop-color="#A8842F"/></linearGradient></defs><polygon points="50,6 88,28 88,72 50,94 12,72 12,28" fill="none" stroke="url(#g)" stroke-width="2.5"/><polygon points="50,20 76,35 76,65 50,80 24,65 24,35" fill="#D9B45A14" stroke="url(#g)" stroke-width="1"/><g fill="#F3DC9A" font-family="Georgia,serif" font-size="9" font-weight="700" text-anchor="middle"><text x="50" y="16">R</text><text x="85" y="37">I</text><text x="85" y="69">A</text><text x="50" y="91">S</text><text x="15" y="69">E</text><text x="15" y="37">C</text></g><circle cx="50" cy="50" r="5" fill="url(#g)"/></svg>
+<p class="kick">Career Preparation · FEB UWKS</p>
+<h1>Kenali Tipe Kerja Anda</h1>
+<p>Isi nama Anda, lalu jawab 30 pernyataan sesuai yang Anda rasakan, bukan yang dianggap benar. Hasilnya: tipe kerja dominan, posisi kerja dan jenis bisnis yang cocok, plus file PDF.</p>
+<div class="rule"><i></i><b></b><i></i></div>
+</div></header>
+
+<main class="w">
+
+<section class="card" id="data">
+<h2>Data peserta</h2>
+<p class="sub">Dipakai hanya untuk nama di file PDF hasil Anda. Data tetap di HP Anda, tidak dikirim ke mana pun.</p>
+<div class="fld">
+<label>Nama lengkap<input id="nama" autocomplete="name" placeholder="Contoh: Rina Kartika"></label>
+<label>Nomor HP/WA (opsional)<input id="hp" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx"></label>
+</div>
+</section>
+<section class="card" id="quiz">
+<div class="top">
+<div><h2>Seberapa Anda suka kegiatan ini?</h2><p class="sub" style="margin:0">Tidak perlu pernah melakukannya. Bayangkan saja.</p></div>
+</div>
+<div class="bar"><i id="pbar"></i></div>
+<p class="prog" id="prog">0 dari 30 terjawab</p>
+<div id="list"></div>
+<div class="top" style="margin-top:14px">
+<button class="btn" id="ulang">Ulangi</button>
+<button class="btn pri" id="lihat" disabled>Lihat hasil</button>
+</div>
+<p class="err" id="err"></p>
+</section>
+
+<section class="res" id="hasil" aria-live="polite">
+<div class="card hero">
+<p class="sub" style="margin:0;letter-spacing:.2em;text-transform:uppercase;font-size:12px;color:var(--gold)">Kode tipe kerja Anda</p>
+<p class="code" id="kode">—</p>
+<p id="ringkas" style="margin:4px 0 0"></p>
+<div class="rows" id="rows"></div>
+</div>
+<div class="card"><h2>Tiga tipe teratas Anda</h2><div id="tipe" style="display:grid;gap:12px;margin-top:10px"></div></div>
+<div class="card"><h2>Simpan hasil Anda</h2><p class="sub">Unduh hasil dalam bentuk PDF untuk disimpan atau dibawa saat konsultasi karier.</p><button class="btn pri" id="pdf">Unduh PDF hasil saya</button></div>
+<div class="note"><b>Penting:</b> ini alat refleksi minat berdasarkan model Holland (RIASEC), bukan psikotes. Psikotes resmi dalam rekrutmen dinilai oleh psikolog. Pakai hasil ini sebagai bahan berpikir dan bahan diskusi, bukan keputusan akhir.</div>
+</section>
+<div class="card halal">
+<h2>Prinsip penutup: pilih pekerjaan dan usaha yang halal</h2>
+<p class="sub" style="margin:0">Apa pun tipe Anda, pastikan halal di tiga hal:</p>
+<ol>
+<li><b>Zatnya halal.</b> Bahan atau barang yang diurus bukan yang diharamkan.</li>
+<li><b>Barang atau jasanya halal.</b> Produk dan layanan yang dihasilkan bermanfaat dan tidak dilarang.</li>
+<li><b>Cara mendapatkannya halal.</b> Transaksinya bebas riba, penipuan, ketidakjelasan (gharar), judi (maysir), dan suap, termasuk saat melamar kerja.</li>
+</ol>
+<p class="dalil">QS Al-Baqarah 168: makanlah yang halal lagi baik. QS Al-Baqarah 275: Allah menghalalkan jual beli dan mengharamkan riba.</p>
+</div>
+</main>
+<footer>Materi Career Preparation · FEB UWKS · Aldy CPA</footer>
+
+<script>
+const T={
+R:{n:'Realistis',s:'Si Praktis',d:'Suka hal yang nyata dan bisa dipegang: alat, barang, lapangan. Lebih senang mengerjakan daripada membahas.',k:['Staf produksi atau PPIC','Logistik, gudang, dan supply chain','Quality control','Pengawas lapangan proyek'],b:['Bengkel atau jasa servis','Produksi skala kecil (makanan, kerajinan)','Pertanian dan peternakan','Jasa konstruksi atau renovasi'],w:'Kurang sabar dengan rapat panjang dan pekerjaan yang terlalu banyak bicara.'},
+I:{n:'Investigatif',s:'Si Analis',d:'Suka mencari tahu, mengolah data, dan memecahkan masalah sampai tuntas.',k:['Auditor atau analis keuangan','Analis kredit atau risiko','Riset pasar dan data analyst','Konsultan pajak'],b:['Jasa konsultan atau analisis','Kursus atau bimbingan belajar','Jasa riset dan survei','Produk berbasis data atau digital'],w:'Bisa terlalu lama menganalisis sebelum bertindak.'},
+A:{n:'Artistik',s:'Si Kreatif',d:'Suka ide baru, desain, tulisan, dan cara kerja yang bebas.',k:['Digital marketing dan konten','Brand atau komunikasi pemasaran','Desain dan media kreatif','Event dan promosi'],b:['Agensi kreatif atau konten','Fashion dan produk kreatif','Kafe atau toko dengan konsep unik','Jasa foto, video, desain'],w:'Mudah bosan dengan rutinitas dan prosedur yang kaku.'},
+S:{n:'Sosial',s:'Si Penolong',d:'Senang membantu, melayani, dan mengembangkan orang lain.',k:['HR dan pengembangan SDM','Customer service atau relationship officer','Trainer, guru, atau dosen','CSR dan pemberdayaan masyarakat'],b:['Lembaga kursus atau pelatihan','Jasa layanan (travel, katering, kesehatan)','Usaha berbasis komunitas','Koperasi'],w:'Sulit berkata tidak dan mudah kelelahan menanggung masalah orang lain.'},
+E:{n:'Enterprising',s:'Si Penggerak',d:'Suka memimpin, meyakinkan orang, menjual, dan mengambil keputusan.',k:['Sales dan business development','Account officer atau marketing bank','Manajemen dan supervisor','Properti dan pemasaran'],b:['Perdagangan dan distribusi','Waralaba atau kemitraan','Agen properti dan asuransi','Usaha yang butuh banyak relasi'],w:'Bisa terlalu cepat mengambil risiko dan kurang sabar dengan detail.'},
+C:{n:'Konvensional',s:'Si Teliti',d:'Suka keteraturan, data yang rapi, prosedur jelas, dan angka yang cocok.',k:['Akuntan dan staf keuangan','Perpajakan dan administrasi','Operasional bank','Audit internal dan compliance'],b:['Jasa pembukuan dan pajak','Jasa administrasi','Toko atau ritel dengan sistem rapi','Usaha yang butuh pengendalian ketat'],w:'Kurang nyaman dengan perubahan mendadak dan situasi tanpa aturan.'}};
+const Q=[
+['R','Memperbaiki barang yang rusak di rumah'],['I','Mencari tahu penyebab sebuah masalah sampai tuntas'],['A','Mendesain poster, konten, atau tampilan'],['S','Mengajari teman yang belum paham'],['E','Meyakinkan orang untuk membeli atau setuju'],['C','Merapikan catatan, file, atau data'],
+['R','Bekerja di lapangan, tidak hanya di meja'],['I','Mengolah data dan angka untuk menarik kesimpulan'],['A','Menulis cerita, caption, atau artikel'],['S','Mendengarkan masalah orang dan membantu mencari jalan keluar'],['E','Memimpin tim atau organisasi'],['C','Mengikuti prosedur yang jelas dengan teliti'],
+['R','Menggunakan mesin atau peralatan kerja'],['I','Membaca laporan atau hasil riset yang panjang'],['A','Membuat ide promosi yang belum pernah ada'],['S','Melayani pelanggan sampai puas'],['E','Berjualan atau punya usaha sampingan'],['C','Mengecek angka sampai benar-benar cocok'],
+['R','Mengawasi proses produksi atau gudang'],['I','Memecahkan soal logika atau teka-teki'],['A','Bekerja dengan cara sendiri tanpa aturan yang kaku'],['S','Ikut kegiatan sosial atau kepanitiaan'],['E','Bernegosiasi harga atau kesepakatan'],['C','Membuat jadwal dan daftar tugas'],
+['R','Membuat sesuatu dengan tangan'],['I','Menguji apakah sebuah informasi benar'],['A','Membuat foto atau video'],['S','Membantu orang lain berkembang'],['E','Mengambil keputusan berisiko demi hasil yang besar'],['C','Mengisi laporan atau formulir dengan rapi']];
+const OPT=[['Tidak suka',0],['Biasa',1],['Suka',2]];
+const ans=Array(Q.length).fill(null);
+const list=document.getElementById('list');
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='q';d.innerHTML='<p><span>'+(i+1)+'.</span>'+q[1]+'</p><div class="opts" role="group" aria-label="Pilihan untuk pernyataan '+(i+1)+'">'+OPT.map(o=>'<button type="button" data-i="'+i+'" data-v="'+o[1]+'" aria-pressed="false">'+o[0]+'</button>').join('')+'</div>';list.appendChild(d)});
+function upd(){const n=ans.filter(a=>a!==null).length;document.getElementById('prog').textContent=n+' dari '+Q.length+' terjawab';document.getElementById('pbar').style.width=(n/Q.length*100)+'%';document.getElementById('lihat').disabled=n<Q.length;
+ document.querySelectorAll('.opts button').forEach(b=>b.setAttribute('aria-pressed',String(ans[+b.dataset.i]===+b.dataset.v)))}
+list.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ans[+b.dataset.i]=+b.dataset.v;upd()});
+document.getElementById('ulang').onclick=()=>{ans.fill(null);upd();document.getElementById('hasil').classList.remove('on');window.scrollTo({top:0,behavior:'smooth'})};
+const ORD='CIESAR';
+let RES=null;
+document.getElementById('lihat').onclick=()=>{
+ const nm=document.getElementById('nama').value.trim(),er=document.getElementById('err');
+ if(!nm){er.textContent='Isi nama lengkap Anda dulu di bagian Data peserta.';document.getElementById('nama').focus();document.getElementById('data').scrollIntoView({behavior:'smooth'});return}
+ er.textContent='';
+ const sc={R:0,I:0,A:0,S:0,E:0,C:0};Q.forEach((q,i)=>sc[q[0]]+=ans[i]);
+ const rk=Object.keys(sc).sort((a,b)=>sc[b]-sc[a]||ORD.indexOf(a)-ORD.indexOf(b));const top=rk.slice(0,3);RES={nm,hp:document.getElementById('hp').value.trim(),sc,rk,top};
+ document.getElementById('kode').textContent=top.join('');
+ document.getElementById('ringkas').innerHTML='Dominan: <b>'+T[top[0]].s+'</b> ('+T[top[0]].n+'), lalu '+T[top[1]].s+' dan '+T[top[2]].s+'.';
+ document.getElementById('rows').innerHTML=rk.map(k=>'<div class="r'+(top.includes(k)?' top3':'')+'"><b>'+k+' · '+T[k].n+'</b><div class="t"><i style="width:'+(sc[k]/10*100)+'%"></i></div><em>'+sc[k]+'/10</em></div>').join('');
+ document.getElementById('tipe').innerHTML=top.map((k,j)=>'<div class="type"><p class="lab">'+(j+1)+' · '+k+' · '+T[k].n+'</p><h3>'+T[k].s+'</h3><p>'+T[k].d+'</p><div class="cols"><div><b>Cocok kerja sebagai</b><ul>'+T[k].k.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div><b>Cocok bisnis di bidang</b><ul>'+T[k].b.map(x=>'<li>'+x+'</li>').join('')+'</ul></div></div><p style="font-size:15px;color:var(--mut)"><b>Perlu dijaga:</b> '+T[k].w+'</p></div>').join('');
+ const h=document.getElementById('hasil');h.classList.add('on');h.scrollIntoView({behavior:'smooth'})};
+document.getElementById('pdf').onclick=()=>{
+ if(!RES)return;
+ if(!(window.jspdf&&window.jspdf.jsPDF)){window.print();return}
+ const {jsPDF}=window.jspdf,d=new jsPDF({unit:'mm',format:'a4'}),W=210,M=16,CW=W-2*M;let y=0;
+ const NV=[31,58,95],GD=[184,145,42],MU=[90,100,118],IN=[20,35,59];
+ const need=h=>{if(y+h>282){d.addPage();y=18}};
+ const para=(t,sz,col,st,gap)=>{d.setFont('helvetica',st||'normal');d.setFontSize(sz);d.setTextColor(...(col||IN));const L=d.splitTextToSize(t,CW);L.forEach(l=>{need(sz*0.45);d.text(l,M,y);y+=sz*0.45});y+=(gap||2)};
+ d.setFillColor(10,20,36);d.rect(0,0,W,34,'F');d.setFillColor(...GD);d.rect(0,34,W,1.2,'F');d.setTextColor(243,220,154);d.setFont('times','bold');d.setFontSize(20);d.text('Hasil Kenali Tipe Kerja Anda',M,16);
+ d.setTextColor(200,205,215);d.setFont('helvetica','normal');d.setFontSize(10);d.text('Tes Minat Holland (RIASEC) - Career Preparation FEB UWKS',M,23);
+ const tg=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+ y=44;d.setTextColor(...IN);d.setFontSize(11);
+ [['Nama',RES.nm],['Nomor HP/WA',RES.hp||'-'],['Tanggal',tg]].forEach(r=>{d.setFont('helvetica','bold');d.text(r[0],M,y);d.setFont('helvetica','normal');d.text(': '+r[1],M+32,y);y+=6});
+ y+=3;d.setFont('helvetica','bold');d.setFontSize(10);d.setTextColor(...MU);d.text('KODE TIPE KERJA',M,y);y+=11;
+ d.setFontSize(30);d.setTextColor(...GD);d.text(RES.top.join(''),M,y);
+ d.setFontSize(11);d.setTextColor(...IN);d.setFont('helvetica','normal');
+ d.text(d.splitTextToSize('Dominan: '+T[RES.top[0]].s+' ('+T[RES.top[0]].n+'), lalu '+T[RES.top[1]].s+' dan '+T[RES.top[2]].s+'.',CW-40),M+40,y-9);y+=8;
+ RES.rk.forEach(k=>{const top=RES.top.includes(k);d.setFont('helvetica',top?'bold':'normal');d.setFontSize(10);d.setTextColor(...IN);d.text(k+' - '+T[k].n,M,y);
+  d.setFillColor(232,224,204);d.roundedRect(M+42,y-3.4,CW-58,4,2,2,'F');const w=(CW-58)*RES.sc[k]/10;if(w>0){d.setFillColor(...(top?GD:NV));d.roundedRect(M+42,y-3.4,w,4,2,2,'F')}
+  d.setTextColor(...MU);d.text(RES.sc[k]+'/10',W-M,y,{align:'right'});y+=7});
+ y+=3;
+ RES.top.forEach((k,j)=>{const t=T[k];need(30);d.setDrawColor(232,224,204);d.line(M,y,W-M,y);y+=7;
+  d.setFont('helvetica','bold');d.setFontSize(9);d.setTextColor(...GD);d.text((j+1)+' - '+k+' - '+t.n.toUpperCase(),M,y);y+=6;
+  para(t.s,14,IN,'bold',1);para(t.d,10.5,IN,'normal',2);
+  para('Cocok kerja sebagai:',10.5,NV,'bold',0);t.k.forEach(x=>para('-  '+x,10.5,IN,'normal',0));y+=2;
+  para('Cocok bisnis di bidang:',10.5,NV,'bold',0);t.b.forEach(x=>para('-  '+x,10.5,IN,'normal',0));y+=2;
+  para('Perlu dijaga: '+t.w,10,MU,'italic',3)});
+ need(40);y+=2;d.setDrawColor(...GD);d.setLineWidth(0.6);const y0=y;y+=7;
+ para('Prinsip penutup: pilih pekerjaan dan usaha yang halal',12,NV,'bold',1);
+ para('1. Zatnya halal: bahan atau barang yang diurus bukan yang diharamkan.',10,IN,'normal',0);
+ para('2. Barang atau jasanya halal: produk dan layanan yang dihasilkan bermanfaat dan tidak dilarang.',10,IN,'normal',0);
+ para('3. Cara mendapatkannya halal: bebas riba, penipuan, gharar, maysir, dan suap, termasuk saat melamar kerja.',10,IN,'normal',1);
+ para('QS Al-Baqarah 168 dan 275.',9,MU,'italic',2);d.roundedRect(M-4,y0,CW+8,y-y0,3,3,'S');y+=6;
+ para('Catatan: ini alat refleksi minat berdasarkan model Holland (RIASEC), bukan psikotes. Psikotes resmi dinilai oleh psikolog. Gunakan hasil ini sebagai bahan berpikir dan diskusi, bukan keputusan akhir.',9,MU,'normal',1);
+ para('Materi Career Preparation - FEB UWKS - Aldy CPA',9,MU,'normal',0);
+ d.save('Hasil-RIASEC-'+RES.nm.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.pdf')};
+upd();
+</script>
+</body>
+</html>
